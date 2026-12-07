@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+config.json
+blur_settings.json
+token.txt
+*.onnx
+*.pt
+bot.log
+bot.pid
+nohup.out
